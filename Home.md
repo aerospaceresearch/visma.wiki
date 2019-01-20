@@ -67,7 +67,7 @@ Below is quick-demo of how to use **visma**.
 
 ## Developer Guide:
 
-For contributing to **visma** refer the [Developer Manual](https://github.com/aerospaceresearch/visma/wiki/Guidelines). If there are any issues or ideas they can be addressed through the [issues](https://github.com/aerospaceresearch/visma/issues) or in [chat room](https://gitter.im/aerospaceresearch/visma).
+For contributing to **visma** refer the [Developer Manual](https://github.com/aerospaceresearch/visma/wiki/Guidelines). If there are any issues or ideas they can be addressed through the [issues](https://github.com/aerospaceresearch/visma/issues) or in [chat room](https://aerospaceresearch.zulipchat.com/#narrow/stream/181873-visma).
 
 If **visma** is to be installed for development:
 
