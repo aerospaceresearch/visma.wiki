@@ -9,6 +9,7 @@
 * [Install](https://github.com/aerospaceresearch/visma/wiki/Install)
 * [Start](https://github.com/aerospaceresearch/visma/wiki/Start)
 * [Examples](https://github.com/aerospaceresearch/visma/wiki/Examples)
+* [Syntax Guidelines](https://github.com/aerospaceresearch/visma/wiki/Syntax)
 
 ### Developer Manual
 * [Guidelines](https://github.com/aerospaceresearch/visma/wiki/Guidelines)
