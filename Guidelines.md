@@ -4,7 +4,7 @@ We have tried our best to create a well-documented code-base, you will find plen
 
 ### Below are the general steps which occur when an expression is solved by VisMa: 
 - ** The input string is entered by the user**: Inputted is accepted in the string format by VisMa.
-- **Tokenization**: The input string is first cleaned by the `tokenizer.py` module. This means all the extra spaces are removed. Now the input string is split into various terms which are tokenized. The terms refer to objects of classes like Constant, Variable, Expression, Exponential, Trigonometric etc. Like a term sin(x) will be converted into a token of type Trigonometric, and a term `+` would be converted into a token of type Binary (or into Plus() which is a subclass of Binary) 
+- **Tokenization**: The input string is first cleaned by the `tokenizer.py` module. This means all the extra spaces are removed. Now the input string is split into various terms which are tokenized. The terms refer to objects of classes like Constant, Variable, Expression, Exponential, Trigonometric etc. Like a term sin(x) will be converted into a token of type Trigonometric, and a term "+" would be converted into a token of type Binary (or into `Plus()` which is a subclass of `Binary`) 
 - **Doing the required operation**: After the expression is tokenized, the tokens are processed according to the operation asked by the user. While doing the operation project takes track of the steps (in the form of comments and animations) which is displayed later after the operation is done. "Comments and Animations" can be thought of as steps involved in solving an equation, where comments are English statements explaining a step and Animation is each mathematical step. 
 
 That's how the project works in general.
