@@ -1,4 +1,4 @@
-This is a quick guide for getting started with visma. To dive deeper into any specific topic, refer the respective page from the sidebar.
+This is a quick guide for getting started with VisMa (Visual Math). To dive deeper into any specific topic, refer the respective page from the sidebar.
 
 ## Contents
 
@@ -11,10 +11,10 @@ This is a quick guide for getting started with visma. To dive deeper into any sp
 
 ## About
 
-**VISualMAth** is an equation solver and visualizer, which aims to help in grasping how mathematical equations are transformed and solved. By this the threshold for obtaining deeper mathematical understanding can be reduced. The project aims to help people solve complex problems and learn. It can help students in learning concepts. It can be used as a simple day-to-day calculator or for double-checking the solution to problems.
+**VISualMAth** is an equation solver and visualizer, which aims to help in grasping how mathematical equations are transformed and solved. By this, the threshold for obtaining deeper mathematical understanding can be reduced. The project aims to help people solve complex problems and learn. It can help students in learning concepts. It can be used as a simple day-to-day calculator or for double-checking the solution to problems.
 
 
-**NOTE:** VISualMAth is supported for **python3** and above only. The recommended installation method is through **pip**. Make sure to check if the pip exists in python3 library by checking the pip version.
+**NOTE:** VISualMAth is supported for **python3** and above only. The recommended installation method is through **pip**. Make sure to check if the pip exists in the python3 library by checking the pip version.
 
 ```shell
 $ pip --version
@@ -52,10 +52,10 @@ Currently, VisMa supports:
 * **Simplify** -- You can either choose to step by step perform each of the sub-function i.e. addition, subtraction, multiplication and division or choose to simplify the whole expression/equation at once.
 * **Find roots** -- You can find roots for a quadratic equation.
 * **Factorize** -- You can factorize a given polynomial.
-* **Solve** -- This feature will allow you to derive the equation for a variable from a given equation. e.g. from x + y = 1, we can get x = 1 - y or y = 1 - x
+* **Solve** -- This feature will allow you to derive the equation for a variable from a given equation. e.g. from x + y = 1, we can get x = 1 - y or y = 1 - x. This feature can also be used to solve the simultaneous equations involving three variables (eg. a1x + b1y + c1z = d1, a2x + b2y + c2z = d2 and a3x + b3y + c3z = d3) 
 * **Integration** -- This feature will allow you to integrate an expression.
 * **Differentiation** -- This feature will allow you to differentiate an expression wrt the selected variable.
-* **Plot** -- This feature will allow you to get an interactive 2D or 3D graph, with equation of line or plane plotted on it, for better visualisation.
+* **Plot** -- This feature will allow you to get an interactive 2D or 3D graph, with the equation of line or plane plotted on it, for better visualisation.
 
 
 ## Using visma
