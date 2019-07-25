@@ -35,15 +35,27 @@ $ pip install visualmath
 $ visma
 ```
 
-**NOTE:** For windows user (and those for whom) the above launching option is not available, to launch **visma** GUI do
+- For Windows users or if the above launching option is not available or if you wish use **visma** CLI follow below steps, from here you will be redirected to VisMa interactive shell, which can be used to open GUI or CLI
 
 ```shell
-$ python
->>> from visma.main import initGUI
->>> initGUI()
+$ python3
+>>> from visma.main import init
+>>> init()
+Welcome! This is Visual Maths Interactive Shell...
+type 'help' for a User Manual and Ctrl + D to Exit prompt
+>>> simplify(2 + x + 11)
+INPUT: 2.0 + x + 11.0
+OPERATION: simplify
+OUTPUT: 13.0 + x
+2.0 + x + 11.0
+(Adding 11.0 and 2.0)
+13.0 + x
+>>> 
+[5]+  Stopped                 python3
+
 ```
 
-For other installation methods check out the [install guide](https://github.com/aerospaceresearch/visma/wiki/Install).
+For other installation, methods check out the [install guide](https://github.com/aerospaceresearch/visma/wiki/Install).
 
 ## Features:
 
