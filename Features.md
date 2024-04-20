@@ -7,6 +7,7 @@ Currently, VisMa supports:
 * **Integration**: This feature will allow you to integrate an expression.
 * **Differentiation**: This feature will allow you to differentiate an expression.
 * **Graph**: This feature will allow you to get an interactive 2D or 3D graph, with equation of line or plane plotted on it, for better visualisation.
+* **Matrix Operations**: This feature will allow you to add, subtract, and multiply two matrices. Can also perform various simplifications on an individual matrix.
 
 * VisMa allows you to use interaction mode, in which you can select a part of your expression/equation and run any of the functions above.
 
